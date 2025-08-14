@@ -9,7 +9,7 @@ Example repository showing how to migrate a Jenkins pipeline to Buildkite, used 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/cnunciato/jenkins-to-buildkite.git
+git clone https://github.com/buildkite/jenkins-to-buildkite.git
 cd jenkins-to-buildkite
 ```
 
