@@ -1,0 +1,10 @@
+ansicolor
+build-name-setter
+configuration-as-code
+github-branch-source
+htmlpublisher
+job-dsl
+nodejs
+role-strategy
+workflow-aggregator
+workflow-multibranch
